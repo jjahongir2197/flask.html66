@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Voting System</title>
+</head>
+<body>
+
+    <h1>Vote Your Favorite Language</h1>
+
+    <form method="POST">
+
+        <select name="choice">
+            <option>Python</option>
+            <option>Java</option>
+            <option>C++</option>
+        </select>
+
+        <button type="submit">Vote</button>
+
+    </form>
+
+    <hr>
+
+    {% for key, value in votes.items() %}
+
+        <h3>{{ key }}: {{ value }}</h3>
+
+    {% endfor %}
+
+</body>
+</html>
